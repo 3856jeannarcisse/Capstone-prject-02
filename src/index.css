@@ -1,0 +1,78 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #c1b9ca;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+
+h1 {
+  margin: 20px 0;
+  color: #333;
+}
+
+form {
+  margin-bottom: 30px;
+}
+
+form input {
+  padding: 20px;
+  margin: 5px;
+  width: 150px;
+}
+
+form button {
+  padding: 10px 15px;
+  background: blue;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: darkblue;
+}
+
+
+
+.employee-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: left;
+  border: #333;
+  border-radius: 25px;
+}
+
+
+.active {
+  color: green;
+}
+
+.inactive {
+  color: red;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+}
